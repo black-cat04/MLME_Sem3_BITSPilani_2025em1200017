@@ -1,0 +1,241 @@
+{
+  "evaluated_at_utc": "2026-12-02T14:24:58.412754+00:00",
+  "policy": {
+    "psi_warning": 0.1,
+    "psi_retrain": 0.2,
+    "missing_rate_delta_warning": 0.05,
+    "missing_rate_delta_retrain": 0.15,
+    "action_warning": "Log warning & inspect upstream data pipeline",
+    "action_retrain": "Trigger scheduled model retraining & validation gate"
+  },
+  "current_batch": {
+    "overall_status": "OK",
+    "numeric_drift": {
+      "sales_lag_1": {
+        "psi": 0.0144,
+        "ks_stat": 0.0413,
+        "ks_pval": 0.0,
+        "severity": "OK",
+        "warning": false,
+        "retrain_recommended": false
+      },
+      "sales_lag_2": {
+        "psi": 0.0132,
+        "ks_stat": 0.0403,
+        "ks_pval": 0.0,
+        "severity": "OK",
+        "warning": false,
+        "retrain_recommended": false
+      },
+      "sales_roll4_mean": {
+        "psi": 0.0374,
+        "ks_stat": 0.0566,
+        "ks_pval": 0.0,
+        "severity": "OK",
+        "warning": false,
+        "retrain_recommended": false
+      },
+      "fuel_price": {
+        "psi": 0.0105,
+        "ks_stat": 0.0232,
+        "ks_pval": 0.001504,
+        "severity": "OK",
+        "warning": false,
+        "retrain_recommended": false
+      },
+      "cpi": {
+        "psi": 0.0196,
+        "ks_stat": 0.0251,
+        "ks_pval": 0.000457,
+        "severity": "OK",
+        "warning": false,
+        "retrain_recommended": false
+      }
+    },
+    "categorical_drift": {
+      "store_type": {
+        "psi": 0.0105,
+        "severity": "OK",
+        "warning": false,
+        "retrain_recommended": false
+      },
+      "region": {
+        "psi": 0.0313,
+        "severity": "OK",
+        "warning": false,
+        "retrain_recommended": false
+      },
+      "season": {
+        "psi": 0.0,
+        "severity": "OK",
+        "warning": false,
+        "retrain_recommended": false
+      }
+    },
+    "missing_rate_drift": {
+      "sales_lag_1": {
+        "ref_missing_rate": 0.0,
+        "cur_missing_rate": 0.0,
+        "delta": 0.0,
+        "severity": "OK"
+      },
+      "sales_lag_2": {
+        "ref_missing_rate": 0.0,
+        "cur_missing_rate": 0.0,
+        "delta": 0.0,
+        "severity": "OK"
+      },
+      "sales_roll4_mean": {
+        "ref_missing_rate": 0.0,
+        "cur_missing_rate": 0.0,
+        "delta": 0.0,
+        "severity": "OK"
+      },
+      "fuel_price": {
+        "ref_missing_rate": 0.0,
+        "cur_missing_rate": 0.0,
+        "delta": 0.0,
+        "severity": "OK"
+      },
+      "cpi": {
+        "ref_missing_rate": 0.0,
+        "cur_missing_rate": 0.0,
+        "delta": 0.0,
+        "severity": "OK"
+      },
+      "store_type": {
+        "ref_missing_rate": 0.0,
+        "cur_missing_rate": 0.0,
+        "delta": 0.0,
+        "severity": "OK"
+      },
+      "region": {
+        "ref_missing_rate": 0.0,
+        "cur_missing_rate": 0.0,
+        "delta": 0.0,
+        "severity": "OK"
+      },
+      "season": {
+        "ref_missing_rate": 0.0,
+        "cur_missing_rate": 0.0,
+        "delta": 0.0,
+        "severity": "OK"
+      }
+    }
+  },
+  "simulated_multi_drift_batch": {
+    "overall_status": "RETRAIN_RECOMMENDED",
+    "numeric_drift": {
+      "sales_lag_1": {
+        "psi": 0.0144,
+        "ks_stat": 0.0413,
+        "ks_pval": 0.0,
+        "severity": "OK",
+        "warning": false,
+        "retrain_recommended": false
+      },
+      "sales_lag_2": {
+        "psi": 0.0132,
+        "ks_stat": 0.0403,
+        "ks_pval": 0.0,
+        "severity": "OK",
+        "warning": false,
+        "retrain_recommended": false
+      },
+      "sales_roll4_mean": {
+        "psi": 0.3247,
+        "ks_stat": 0.2195,
+        "ks_pval": 0.0,
+        "severity": "RETRAIN_RECOMMENDED",
+        "warning": true,
+        "retrain_recommended": true
+      },
+      "fuel_price": {
+        "psi": 0.0205,
+        "ks_stat": 0.0387,
+        "ks_pval": 1e-06,
+        "severity": "OK",
+        "warning": false,
+        "retrain_recommended": false
+      },
+      "cpi": {
+        "psi": 0.0196,
+        "ks_stat": 0.0251,
+        "ks_pval": 0.000457,
+        "severity": "OK",
+        "warning": false,
+        "retrain_recommended": false
+      }
+    },
+    "categorical_drift": {
+      "store_type": {
+        "psi": 3.2036,
+        "severity": "RETRAIN_RECOMMENDED",
+        "warning": true,
+        "retrain_recommended": true
+      },
+      "region": {
+        "psi": 0.0313,
+        "severity": "OK",
+        "warning": false,
+        "retrain_recommended": false
+      },
+      "season": {
+        "psi": 0.0,
+        "severity": "OK",
+        "warning": false,
+        "retrain_recommended": false
+      }
+    },
+    "missing_rate_drift": {
+      "sales_lag_1": {
+        "ref_missing_rate": 0.0,
+        "cur_missing_rate": 0.0,
+        "delta": 0.0,
+        "severity": "OK"
+      },
+      "sales_lag_2": {
+        "ref_missing_rate": 0.0,
+        "cur_missing_rate": 0.0,
+        "delta": 0.0,
+        "severity": "OK"
+      },
+      "sales_roll4_mean": {
+        "ref_missing_rate": 0.0,
+        "cur_missing_rate": 0.0,
+        "delta": 0.0,
+        "severity": "OK"
+      },
+      "fuel_price": {
+        "ref_missing_rate": 0.0,
+        "cur_missing_rate": 0.3333,
+        "delta": 0.3333,
+        "severity": "RETRAIN_RECOMMENDED"
+      },
+      "cpi": {
+        "ref_missing_rate": 0.0,
+        "cur_missing_rate": 0.0,
+        "delta": 0.0,
+        "severity": "OK"
+      },
+      "store_type": {
+        "ref_missing_rate": 0.0,
+        "cur_missing_rate": 0.0,
+        "delta": 0.0,
+        "severity": "OK"
+      },
+      "region": {
+        "ref_missing_rate": 0.0,
+        "cur_missing_rate": 0.0,
+        "delta": 0.0,
+        "severity": "OK"
+      },
+      "season": {
+        "ref_missing_rate": 0.0,
+        "cur_missing_rate": 0.0,
+        "delta": 0.0,
+        "severity": "OK"
+      }
+    }
+  }
+}

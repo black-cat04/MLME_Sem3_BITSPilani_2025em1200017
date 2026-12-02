@@ -1,0 +1,29 @@
+{
+  "batch_size": 10000,
+  "runs": 35,
+  "hardware": {
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "cpu_count": 2,
+    "physical_ram_gb": 12.67,
+    "python_version": "3.13.18"
+  },
+  "artifact_loading": {
+    "load_time_sec": 0.00958,
+    "load_time_ms": 9.58
+  },
+  "inference_latency_sec": {
+    "mean": 0.19828,
+    "std": 0.04291,
+    "p50": 0.1718,
+    "p95": 0.2552,
+    "p99": 0.26456
+  },
+  "throughput_records_per_sec": {
+    "mean": 52691.69,
+    "std": 10766.38,
+    "p50": 58207.29,
+    "p95": 64008.62,
+    "p99": 64339.65
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "model_version": "lgbm-l1-v1.1",
+  "trained_at_utc": "2026-12-02T14:24:47.427937+00:00",
+  "forecasting_mode": "rolling_one_step_ahead",
+  "forecasting_assumption": "Rolling one-step-ahead forecasting: lag and rolling features for week t are computed strictly from historical sales up to t-1 within each store-department series. Actuals are assumed available after each period before generating the next weekly forecast (not an unassisted multi-week direct forecast).",
+  "splits": {
+    "rows_after_safe_merge": 156000,
+    "unique_dates": 156,
+    "date_min": "2022-01-01",
+    "date_max": "2024-12-21",
+    "train_cutoff": "2024-01-27",
+    "val_cutoff": "2024-07-06",
+    "train_rows_raw_split": 109000,
+    "train_rows_after_lag1": 108000,
+    "val_rows": 23000,
+    "test_rows": 24000,
+    "non_positive_sales_pct": 0.0,
+    "forecasting_mode": "rolling_one_step_ahead",
+    "forecasting_assumption": "Rolling one-step-ahead forecasting: lag and rolling features for week t are computed strictly from historical sales up to t-1 within each store-department series. Actuals are assumed available after each period before generating the next weekly forecast (not an unassisted multi-week direct forecast).",
+    "raw_summary": {
+      "features": {
+        "file": "features.csv",
+        "rows": 7800,
+        "cols": 14,
+        "columns": [
+          "store_id",
+          "date",
+          "temperature",
+          "fuel_price",
+          "markdown_1",
+          "markdown_2",
+          "markdown_3",
+          "markdown_4",
+          "markdown_5",
+          "cpi",
+          "unemployment",
+          "is_holiday",
+          "holiday_name",
+          "season"
+        ],
+        "missing_pct": {
+          "holiday_name": 88.46
+        }
+      },
+      "sales": {
+        "file": "sales.csv",
+        "rows": 156000,
+        "cols": 5,
+        "columns": [
+          "store_id",
+          "department",
+          "date",
+          "weekly_sales",
+          "is_holiday"
+        ],
+        "missing_pct": {}
+      },
+      "stores": {
+        "file": "stores.csv",
+        "rows": 50,
+        "cols": 4,
+        "columns": [
+          "store_id",
+          "store_type",
+          "store_size",
+          "region"
+        ],
+        "missing_pct": {}
+      }
+    }
+  },
+  "feature_count": 39,
+  "features": [
+    "store_id",
+    "department",
+    "store_size",
+    "temperature",
+    "fuel_price",
+    "markdown_1",
+    "markdown_2",
+    "markdown_3",
+    "markdown_4",
+    "markdown_5",
+    "cpi",
+    "unemployment",
+    "has_holiday_name",
+    "has_missing_markdown_1",
+    "has_missing_markdown_2",
+    "has_missing_markdown_3",
+    "has_missing_markdown_4",
+    "has_missing_markdown_5",
+    "has_missing_temperature",
+    "has_missing_fuel_price",
+    "has_missing_cpi",
+    "has_missing_unemployment",
+    "is_holiday_flag",
+    "year",
+    "month",
+    "weekofyear",
+    "dayofyear",
+    "quarter",
+    "sales_lag_1",
+    "sales_lag_2",
+    "sales_lag_4",
+    "sales_roll2_mean",
+    "sales_roll4_mean",
+    "sales_roll8_mean",
+    "sales_roll4_std",
+    "store_type",
+    "region",
+    "season",
+    "holiday_name_clean"
+  ],
+  "baseline_lag1": {
+    "test_mae": 36832.601,
+    "test_wape": 0.598698
+  },
+  "baseline_ridge": {
+    "test_mae": 27417.222,
+    "test_wape": 0.445655
+  },
+  "lgbm_model": {
+    "val_mae": 21670.1321,
+    "val_wape": 0.4265,
+    "test_mae": 26541.2991,
+    "test_wape": 0.431417,
+    "best_iteration": 116
+  },
+  "prediction_interval_offsets": {
+    "q10": -36338.3148,
+    "q90": 36363.2232
+  }
+}

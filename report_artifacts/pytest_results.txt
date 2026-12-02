@@ -1,0 +1,18 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-8.4.2, pluggy-1.7.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /content/mini-production-ml-system
+plugins: platformdirs-4.14.3, anyio-4.16.0, typeguard-4.6.0, langsmith-0.14.17
+collecting ... collected 8 items
+
+tests/test_inference_robustness.py::test_1_missing_numeric_value_imputed PASSED [ 12%]
+tests/test_inference_robustness.py::test_2_missing_column_safely_handled PASSED [ 25%]
+tests/test_inference_robustness.py::test_3_unseen_category_encoded_minus_one PASSED [ 37%]
+tests/test_inference_robustness.py::test_4_extreme_numeric_outlier_capped PASSED [ 50%]
+tests/test_inference_robustness.py::test_5_malformed_input_raises_clear_error PASSED [ 62%]
+tests/test_inference_robustness.py::test_6_model_failure_engages_independent_fallback PASSED [ 75%]
+tests/test_inference_robustness.py::test_7_empty_input_file_gracefully_rejected PASSED [ 87%]
+tests/test_inference_robustness.py::test_8_prediction_output_invariants PASSED [100%]
+
+============================== 8 passed in 3.03s ===============================
+
